@@ -4,7 +4,7 @@ Mothy Eats V10 AI + Budget upgrade preserves the cookbook, custom recipes, meal 
 
 ## What changed
 - Replaced Netlify Functions with Cloudflare Pages Functions in `functions/api/`.
-- AI meal planner uses Google's Gemini Developer API (default model `gemini-2.5-flash`) instead of OpenAI API.
+- AI meal planner uses Google's Gemini Developer API (default model `gemini-3.5-flash-lite`) instead of OpenAI API.
 - Frontend AI endpoints now use `/api/meal-plan` and `/api/ai-status`.
 - Jewel-Osco price lookup is ported to `/api/jewel-prices`; this is optional and requires a separate AZLabs key.
 - `_routes.json` routes only `/api/*` requests through Functions so ordinary static/PWA assets stay static.
@@ -23,7 +23,7 @@ Official guide: https://developers.cloudflare.com/pages/framework-guides/deploy-
 1. Create a key in Google AI Studio: https://aistudio.google.com/apikey
 2. In Cloudflare dashboard open your Pages project → Settings → Variables and Secrets (or Settings → Functions → Environment variables, UI wording may vary).
 3. Add `GEMINI_API_KEY` as a secret and paste your key there. Never put it in app.js, index.html, GitHub, or the ZIP.
-4. Optional: add `GEMINI_MODEL` with `gemini-2.5-flash` if you want to explicitly set the default model.
+4. Optional: add `GEMINI_MODEL` with `gemini-3.5-flash-lite` if you want to explicitly set the default model.
 5. Save, then trigger a new deployment so the Functions use the new secret.
 6. Open the app → Settings → AI meal planner connection → Check AI connection.
 

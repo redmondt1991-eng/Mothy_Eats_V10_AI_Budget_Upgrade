@@ -13,7 +13,7 @@ export async function onRequest({ request, env }) {
   if (!key) return json({ connected: false, status: "Cloudflare function is deployed, but GEMINI_API_KEY is not set." });
 
   try {
-    const model = env.GEMINI_MODEL || "gemini-2.5-flash";
+    const model = env.GEMINI_MODEL || "gemini-3.5-flash-lite";
     const r = await fetch(`https://generativelanguage.googleapis.com/v1beta/models/${encodeURIComponent(model)}?key=${encodeURIComponent(key)}`);
     const data = await r.json();
     if (r.ok) return json({ connected: true, status: `Gemini API key accepted. Model ${model} is reachable.` });
