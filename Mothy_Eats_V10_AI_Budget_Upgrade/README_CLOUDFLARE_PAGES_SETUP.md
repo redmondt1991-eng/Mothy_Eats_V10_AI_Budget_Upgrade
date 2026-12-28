@@ -29,3 +29,4 @@ NOTES
 - Gemini generates new recipe cards, saves them to the cookbook, and uses budget targets for estimated meal costs.
 - Recipe and planner data are stored locally in the browser. Use Export Backup before switching devices or clearing browser data.
 - Cloudflare Pages Functions require a Git-based deployment; a simple static drag-and-drop upload will not deploy the functions.
+\nV10 changes: AI-generated meals remain plan-only drafts until manually saved with Add to cookbook. Settings includes an AZ Labs status check. Configure AZLABS_API_KEY as a Cloudflare Pages runtime secret. The existing Jewel-Osco product lookup uses this key; Gemini's estimated recipe totals do not yet automatically use per-ingredient live pricing.\n

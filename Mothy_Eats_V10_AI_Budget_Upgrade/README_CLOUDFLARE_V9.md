@@ -38,3 +38,4 @@ This feature is not included in the free Gemini tier and is not required for mea
 - Gemini creates a plan by selecting recipe IDs from the recipes already in your cookbook. It does not invent new recipe cards or claim live inventory/price data.
 - Free Gemini API quotas are limited and may vary by model, region, and Google's current terms. Cloudflare Pages Functions free plan has request quotas; see Cloudflare's current pricing/limits.
 - Static app can work without AI backend; AI planning requires the deployed function and a valid Gemini API key.
+\nV10 changes: AI-generated meals remain plan-only drafts until manually saved with Add to cookbook. Settings includes an AZ Labs status check. Configure AZLABS_API_KEY as a Cloudflare Pages runtime secret. The existing Jewel-Osco product lookup uses this key; Gemini's estimated recipe totals do not yet automatically use per-ingredient live pricing.\n
